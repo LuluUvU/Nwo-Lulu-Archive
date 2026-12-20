@@ -1,0 +1,6 @@
+{
+  "name": "NewWorld Online — NWO & Tokyo Modular RPG Portal",
+  "description": "Cổng tra cứu cơ sở dữ liệu liên kết chéo cho thế giới NewWorld Online & Tokyo: bản đồ 10 tầng, 23 hồ sơ nhân vật, 36 chức nghiệp, giả lập /prism, máy tính sát thương và trình tạo hồ sơ 13 mục.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
